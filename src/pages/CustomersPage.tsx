@@ -119,7 +119,7 @@ const CustomersPage = () => {
                         src={customer.avatar}
                         alt={customer.name}
                         className="w-8 h-8 rounded-full object-cover"
-                        onError={(e) => (e.currentTarget.src = "https://img-wrapper.vercel.app/image?url=https://placehold.co/40x40/E0E0E0/B0B0B0?text=?")} // Fallback for broken avatar links
+                        onError={(e) => (e.currentTarget.src = "https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://placehold.co/40x40/E0E0E0/B0B0B0?text=?")} // Fallback for broken avatar links
                       />
                       <div>
                         <p className="font-medium">{customer.name}</p>
